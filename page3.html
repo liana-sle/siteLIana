@@ -27,7 +27,7 @@
   }
   h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:400;color:var(--brown);}
 
-  /* Шапка */
+  /* ---------- Шапка ---------- */
   header{
     background:var(--brown);
     height:55vh;
@@ -38,7 +38,7 @@
   header p{font-size:1rem;letter-spacing:4px;text-transform:uppercase;margin-top:15px;color:var(--beige);}
   header .line{width:80px;height:1px;background:var(--pudra);margin:25px auto;}
 
-  /* Навигация */
+  /* ---------- Навигация ---------- */
   nav{
     position:sticky;top:0;z-index:10;
     background:rgba(247,243,238,.95);
@@ -53,14 +53,14 @@
   }
   nav a:hover{color:var(--gold);}
 
-  /* Секции */
+  /* ---------- Секции ---------- */
   section{max-width:900px;margin:0 auto;padding:80px 25px;}
   section h2{font-size:2.4rem;margin-bottom:15px;text-align:center;}
   section h2::after{content:"";display:block;width:60px;height:1px;background:var(--gold);margin:18px auto 0;}
   .subtitle{text-align:center;font-style:italic;font-family:'Cormorant Garamond',serif;
             font-size:1.2rem;color:var(--gold);margin-bottom:45px;}
 
-  /* Контакты */
+  /* ---------- Контакты ---------- */
   .contact-list{
     display:grid;
     grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
@@ -76,7 +76,7 @@
   .contact-item a{color:var(--gold);text-decoration:none;word-break:break-word;}
   .contact-item a:hover{text-decoration:underline;}
 
-  /* Футер */
+  /* ---------- Футер ---------- */
   footer{background:var(--brown);color:var(--beige);text-align:center;padding:50px 20px;margin-top:60px;}
   footer a{color:var(--pudra);text-decoration:none;}
   footer a:hover{text-decoration:underline;}
@@ -89,21 +89,21 @@
 </head>
 <body>
 
-<! Шапка >
+<!-- ======= ШАПКА ======= -->
 <header>
   <h1>Контакты</h1>
   <div class="line"></div>
   <p>Лиана Слепуха · Модель</p>
 </header>
 
-<! Навигация >
+<!-- ======= НАВИГАЦИЯ ======= -->
 <nav>
   <a href="index.html">Главная</a>
   <a href="page2.html">Портфолио</a>
   <a href="#contact">Связаться</a>
 </nav>
 
-<! Контакты >
+<!-- ======= КОНТАКТЫ ======= -->
 <section id="contact">
   <h2>Связаться со мной</h2>
   <p class="subtitle">Открыта к съёмкам, показам и творческим проектам</p>
@@ -117,7 +117,7 @@
   </div>
 </section>
 
-<! Футер >
+<!-- ======= ФУТЕР ======= -->
 <footer>
   <h2 style="color:var(--beige);">Лиана Слепуха</h2>
   <p class="social">
